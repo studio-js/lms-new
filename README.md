@@ -51,3 +51,7 @@ git clone https://github.com/studio-js/lms-new.git .claude/skills/lms-new
 
 - lms-blueprint: 프로토타입 설계 기준. 운영 LMS의 화면과 구조가 들어 있어 저장소는 비공개
 - [lms-verify](https://github.com/studio-js/lms-verify): 기능별 검증 순서
+
+## 라이선스
+
+MIT License입니다. 전문은 `LICENSE` 에 있습니다.
